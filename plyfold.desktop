@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Plyfold
+Comment=Run coding agents side by side
+Exec=plyfold
+Icon=plyfold
+Terminal=false
+Categories=Development;

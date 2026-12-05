@@ -1,0 +1,22 @@
+--- a/apps/desktop/src/components/SettingsView.tsx
++++ b/apps/desktop/src/components/SettingsView.tsx
+@@ -518,7 +518,7 @@
+           </div>
+         ))}
+       </dl>
+-      <UpdateCheck />
++      {!import.meta.env.VITE_PLYFOLD_SYSTEM_PACKAGE && <UpdateCheck />}
+       {repo && (
+         <div className="flex flex-wrap gap-2">
+           <button
+--- a/apps/desktop/src/state/update.ts
++++ b/apps/desktop/src/state/update.ts
+@@ -99,7 +99,7 @@
+ 
+ /** Background checks for the installed app (called once at startup) */
+ export function startUpdateChecks() {
+-  if (!inTauri || import.meta.env.DEV) return;
++  if (!inTauri || import.meta.env.DEV || import.meta.env.VITE_PLYFOLD_SYSTEM_PACKAGE) return;
+   setTimeout(() => void checkForUpdate(true), 10_000);
+   setInterval(() => void checkForUpdate(true), 6 * 60 * 60 * 1000);
+ }
