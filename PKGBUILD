@@ -1,5 +1,5 @@
 pkgname=plyfold
-pkgver=0.14.3
+pkgver=0.15.0
 pkgrel=1
 pkgdesc='Desktop workspace for running coding agents side by side'
 arch=('x86_64')
@@ -15,7 +15,7 @@ options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::https://codeload.github.com/Tettu0530/plyfold/tar.gz/refs/tags/v$pkgver"
         'plyfold.desktop'
         'disable-self-update.patch')
-sha256sums=('cd46a7c55a60bb933d29f90238cc00733fbe1dbead960730052e2a346ac8cbc4'
+sha256sums=('1276581efc7bc31f8959822b7709a39856674ed9075e9f4ba5011d9af27c00ff'
             'a6ffdb2596f8c5f3ab8577f5c748b0728bf2b9b1364c12bb8f36b9741c782a0a'
             'dbacb2e0601f4373c5915f14e7e3d963641e09d70e1ed5ef7d9d02820571c4bb')
 
